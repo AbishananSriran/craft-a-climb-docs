@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPS 643 - Virtual Reality - Craft A Climb!</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f5f5f5;
+            color: #333;
+            text-align: center;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        figure {
+            margin: 20px 0;
+        }
+        figcaption {
+            font-style: italic;
+            margin-top: 10px;
+        }
+        h1, h2, h3 {
+            margin-bottom: 10px;
+        }
+        .info {
+            text-align: left;
+            margin-top: 20px;
+        }
+        .video-container {
+            margin-top: 30px;
+        }
+        iframe, video {
+            width: 100%;
+            max-width: 800px;
+            height: 450px;
+            border: none;
+            border-radius: 8px;
+        }
+        a {
+            color: #007acc;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Course Information -->
+        <h2>Toronto Metropolitan University</h2>
+        <h3>Department of Computer Science</h3>
+        <h3>CPS643 Virtual Reality</h3>
+
+        <!-- Project Title -->
+        <h1>Craft A Climb!</h1>
+
+        <!-- Authors -->
+        <p><strong>Project Authors:</strong> Harman Suri, Abishanan Sriranjan</p>
+
+        <!-- Snapshot Image with Caption -->
+        <figure>
+            <h2>Project Snapshot</h2>
+            <img src="images/Climb1.png" alt="Project Snapshot">
+            <figcaption>
+                <strong>Craft A Climb!</strong> – The ultimate wall crafting and bouldering experience.
+            </figcaption>
+        </figure>
+
+        <!-- Project Description -->
+        <div class="info">
+            <h2>Project Description</h2>
+            <p>
+                The goal of this project is to create a rock climbing game to simulate a real-life bouldering gym. We approached this project two ways: we first want to create a climbing wall builder, where the player can choose their own holds and make their own route. 
+                Our second goal is to implement the ability to climb a route in an optional gamified or realistic fashion. The user can choose more difficult, but realistic options, such as realistic fatigue and grip. They may also choose more gamified options, such as movable holds and adjusting boulder properties (scale and rotation).
+                Inspired by similar games without custom builders such as The Climb, our project incorporates a fitness activity (rock climbing) into a realistic VE. In general, we are aiming to build a creative builder game and a sports simulation-type game in one.
+            </p>
+        </div>
+
+        <!-- Embedded Video -->
+        <div class="video-container">
+            <h2>Project Video</h2>
+
+            <!-- Option 1: Local Video -->
+            <video controls>
+                <source src="video/demo.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+
+            <!-- Option 2: YouTube Video (replace VIDEO_ID) -->
+            <!--
+            <iframe 
+                src="https://www.youtube.com/embed/VIDEO_ID"
+                allowfullscreen>
+            </iframe>
+            -->
+
+            <p>
+                <a href="https://drive.google.com/file/d/1TOa-ZGmRWj3WOWgi5fQEeC8XcTlFA3WK/view?usp=sharing" target="_blank">
+                    Watch on Google Drive
+                </a>
+            </p>
+        </div>
+
+        <!-- Additional Images -->
+        <div class="info">
+            <h2>Additional Media</h2>
+            <img src="images/Climb2.png" alt="Climb Screenshot 2">
+            <img src="images/Boulder.png" alt="Boulder Screenshot">
+            <img src="images/Chalk.png" alt="Chalk Screenshot">
+            <img src="images/Default.png" alt="Default Screenshot">
+            <img src="images/Stamina.png" alt="Stamina Screenshot">
+            <img src="images/Trash.png" alt="Trash Bin Screenshot">
+            <img src="images/UI.png" alt="UI Screenshot">
+        </div>
+
+        <!-- Additional Links -->
+        <div class="info">
+            <h2>Additional Information</h2>
+            <ul>
+                <li><a href="https://github.com/AbishananSriran/CraftAClimb/" target="_blank">Project Repository (GitHub)</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
